@@ -16,9 +16,8 @@ To provide a stable experience, the App uses third-party services provided by Go
 * **Firebase Crashlytics:** Collects stack traces and device state information to help us fix bugs.
 * **Google Analytics for Firebase:** Collects anonymous usage data (e.g., button clicks, session duration) to help us improve the App.
 
-These services may collect anonymized or pseudonymous technical identifiers solely for analytics and crash reporting purposes.
-This data is not used for advertising, profiling, or tracking users across apps or websites.
-You can find Google’s Privacy Policy here: [https://policies.google.com/privacy](https://policies.google.com/privacy).
+  These services may collect anonymized or pseudonymous technical identifiers solely for analytics and crash reporting purposes.
+  This data is not used for advertising, profiling, or tracking users across apps or websites.
 ---
 
 ## ⚠️ Legal Disclaimer
