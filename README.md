@@ -14,7 +14,7 @@ PaySnap does **not** require user authentication (login) or the creation of an a
 ### 2. Third-Party Services (Analytics & Crash Reporting)
 To provide a stable experience, the App uses third-party services provided by Google (Firebase). These services collect technical, non-identifying information:
 * **Firebase Crashlytics:** Collects stack traces and device state information to help us fix bugs.
-* **Google Analytics for Firebase:** Collects anonymous usage data (e.g., button clicks, session duration) to help us improve the App.
+<!--* **Google Analytics for Firebase:** Collects anonymous usage data (e.g., button clicks, session duration) to help us improve the App.-->
 
   These services may collect anonymized or pseudonymous technical identifiers solely for analytics and crash reporting purposes.
   This data is not used for advertising, profiling, or tracking users across apps or websites.
