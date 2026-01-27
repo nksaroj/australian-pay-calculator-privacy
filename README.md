@@ -8,16 +8,26 @@ PaySnap ("the App") is developed by an independent developer. We value your priv
 
 ## 🔒 Privacy Policy
 
-### 1. Information Collection and Use
-PaySnap does **not** require user authentication (login) or the creation of an account. We do not collect "Personal Information" such as your name, email address, or phone number.
+## 1. Zero Personal Data Collection
+PaySnap does **not** require user accounts, logins, or any form of registration. 
 
-### 2. Third-Party Services (Analytics & Crash Reporting)
-To provide a stable experience, the App uses third-party services provided by Google (Firebase). These services collect technical, non-identifying information:
-* **Firebase Crashlytics:** Collects stack traces and device state information to help us fix bugs.
+We do **not** collect, "sell," or "share" any personal information from any user. This includes, but is not limited to:
+* Identity data (Names, Emails, Phone numbers)
+* Financial or Transactional data
+* Device Identifiers (IDFA/AAID)
+* Real-time location data
 
+Because the App does not collect personal information from any individual, it is inherently compliant with global privacy standards for users of all ages.
 
-These services may collect anonymized or pseudonymous technical identifiers solely for analytics and crash reporting purposes.
-This data is not used for advertising, profiling, or tracking users across apps or websites.
+## 2. Technical Diagnostics & Stability
+To ensure a reliable experience, we use **Google Firebase (Crashlytics)**. This service helps us identify and fix technical errors. The data collected is strictly **non-identifying** and **diagnostic** in nature:
+
+* **Scope:** Information such as device type, OS version, and stack traces at the time of a crash.
+* **Usage:** This data is used exclusively for debugging and performance optimization. 
+* **Privacy:** We do not use this data for marketing, profiling, or tracking users across other apps or websites.
+
+## 3. Data Storage
+All App data is stored locally on your device. We do not maintain any cloud databases or servers that store user-generated content.
 
 ---
 
