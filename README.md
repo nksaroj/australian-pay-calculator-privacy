@@ -15,7 +15,6 @@ We do **not** collect, "sell," or "share" any personal information from any user
 * Identity data (Names, Emails, Phone numbers)
 * Financial or Transactional data
 * Device Identifiers (IDFA/AAID)
-* Real-time location data
 
 Because the App does not collect personal information from any individual, it is inherently compliant with global privacy standards for users of all ages.
 
